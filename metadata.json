@@ -1,0 +1,6 @@
+{
+  "name": "AI-Driven Documentation & Quiz Generation System",
+  "description": "AI-powered learning and productivity platform that converts uploaded PDF, DOCX, and TXT materials into structured documentation and interactive quizzes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
